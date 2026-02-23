@@ -1,0 +1,9 @@
+services:
+  api:
+    build: .
+    container_name: user_api
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./users.json:/app/users.json
+    restart: unless-stopped
